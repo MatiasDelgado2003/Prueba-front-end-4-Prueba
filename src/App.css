@@ -1,0 +1,97 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#eef2f5;
+}
+
+
+
+
+.navbar{
+    background:#1f2937;
+    color:white;
+    padding:25px 40px;
+    text-align:left;
+}
+
+.navbar h1{
+    font-size:38px;
+}
+
+.navbar p{
+    margin-top:5px;
+    color:#d1d5db;
+}
+
+
+.menu-pizarra{
+    width:90%;
+    margin:40px auto;
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+
+.plato-card{
+    background:white;
+    display:flex;
+    align-items:center;
+    gap:25px;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+
+
+.plato-card img{
+    width:220px;
+    height:160px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+
+
+.plato-card h3{
+    color:#8B0000;
+    margin-bottom:15px;
+    font-size:28px;
+}
+
+
+.plato-card p{
+    font-size:18px;
+    margin:8px 0;
+    color:#444;
+}
+
+
+.plato-card button{
+    margin-top:15px;
+    margin-right:10px;
+    padding:10px 18px;
+    border:none;
+    border-radius:8px;
+    color:white;
+    cursor:pointer;
+}
+
+.plato-card button:first-of-type{
+    background:#2563eb;
+}
+
+.plato-card button:last-of-type{
+    background:#dc2626;
+}
+
+.plato-card:hover{
+    transform:scale(1.02);
+    transition:.3s;
+}
